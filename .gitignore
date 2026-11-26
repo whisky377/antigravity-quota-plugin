@@ -1,0 +1,10 @@
+*.asar
+*.bak
+*.tmp
+*.log
+.env
+.env.*
+.gemini/
+quota-status.json
+node_modules/
+
